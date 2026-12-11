@@ -7,8 +7,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1550 1670'%3E%3Cg fill='%23d946ef'%3E%3Cpath d='M0 375 L740 797 L740 971 L172 647 L172 1170 L600 1415 L600 1240 L429 1143 L429 968 L740 1146 L740 1668 L0 1247 Z'/%3E%3Cpath d='M814 797 L1549 377 L1549 551 L949 894 L949 1417 L1549 1075 L1549 1249 L814 1668 Z'/%3E%3Cpath d='M30 354 L182 267 L262 308 L339 265 L416 307 L494 263 L571 305 L648 261 L726 303 L803 259 L881 301 L958 257 L1036 299 L1113 256 L723 45 L800 2 L878 44 L955 0 L1422 253 L1345 296 L1424 338 L1347 381 L1425 424 L963 687 L886 645 L809 688 L731 647 L1115 428 L1037 385 L960 429 L882 387 L806 431 L728 389 L651 433 L573 391 L496 435 L418 393 L341 437 L263 395 L186 439 Z'/%3E%3C/g%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Oxanium:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -29,21 +30,20 @@
     </g>
   </defs>
 </svg>
-
-<div class="glow"></div>
 <canvas id="stars" aria-hidden="true"></canvas>
 <div class="bgimg" id="bgimg" aria-hidden="true"></div>
 <div class="bgshade" aria-hidden="true"></div>
+<div class="bgfade" aria-hidden="true"></div>
+  
+<a class="skip" href="#main">Lewati ke konten</a>
 
 <header>
   <div class="wrap bar">
     <a class="logo" href="#beranda">
-      <svg class="mark" viewBox="0 0 1550 1670" aria-hidden="true"><use href="#gc-mark"/></svg>GAMMACUBE
-    </a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span class="material-icons" aria-hidden="true">menu</span></button>
+    <svg class="mark" viewBox="0 0 1550 1670" aria-hidden="true"><use href="#gc-mark"/></svg><span class="brand">Gamma<span class="cube">Cube</span></span>    </a>
     <nav id="menu" aria-label="Navigasi utama">
       <ul>
-        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#beranda">Home</a></li>
         <li><a href="https://www.gammacube.net/wiki" target="_blank" rel="noopener">Wiki</a></li>
         <li><a href="https://www.gammacube.net/toko" target="_blank" rel="noopener">Toko</a></li>
         <li><a href="https://www.gammacube.net/vote" target="_blank" rel="noopener">Vote</a></li>
@@ -51,28 +51,26 @@
         <li><a href="https://www.gammacube.net/login" target="_blank" rel="noopener">Dashboard</a></li>
       </ul>
     </nav>
+    <a class="btn fill sm" href="#join">Play now</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span class="material-icons" aria-hidden="true">menu</span></button>
   </div>
 </header>
 
-<main>
+<main id="main">
 <section id="beranda">
   <div class="wrap hero">
     <div class="htext">
-      <span class="tag">GAMMACUBE.NET · EST. 2024</span>
-      <h1><span class="grad">GammaCube</span></h1>
+      <h1>GammaCube</h1>
       <p class="tagline">lebih dari yang secukupnya~</p>
-      <p class="lead">Server Minecraft untuk versi 1.21 ke atas. Salin alamatnya, masuk, dan mulai bermain.</p>
-      <div class="ipbox">
-        <div class="iplabel">ALAMAT SERVER</div>
-        <button class="ipbtn" id="copyBtn" type="button" aria-label="Salin alamat server gammacube.net">
-          <span class="ipcode" id="ipText">gammacube.net</span>
-          <span class="ipact"><span class="material-icons" aria-hidden="true">content_copy</span><span id="copyLabel">Salin</span></span>
-        </button>
-      </div>
+      <p class="lead"></p>
+      <button class="ipbtn" id="copyBtn" type="button" aria-label="Salin alamat server gammacube.net">
+        <span class="ipcode" id="ipText">gammacube.net</span>
+        <span class="ipact"><span class="material-icons" aria-hidden="true">content_copy</span><span id="copyLabel">Salin</span></span>
+      </button>
       <p class="hint" id="hint" role="status">Versi 1.21+</p>
       <div class="cta">
         <a class="btn fill" href="#join">Play now</a>
-        <a class="btn" href="https://discord.gg/gammacube" target="_blank" rel="noopener">Join Discord ↗</a>
+        <a class="btn" href="https://discord.gg/gammacube" target="_blank" rel="noopener">Join Discord</a>
       </div>
     </div>
 
@@ -89,65 +87,77 @@
       </div>
     </div>
   </div>
-</section>
 
-<section class="eqsec" aria-hidden="true"><div class="wrap"><div class="eq" id="eq"></div></div></section>
-
-<section aria-label="Ringkasan server" style="padding-bottom:72px">
   <div class="wrap">
-    <div class="stats">
-      <div><b class="grad" id="statOnline">-</b><span>Pemain online</span></div>
-      <div><b class="grad" id="statReg">-</b><span>Pemain terdaftar</span></div>
-      <div><b class="grad">1.21+</b><span>Versi game</span></div>
-      <div><b class="grad" data-count="2024">2024</b><span>Sejak</span></div>
-    </div>
+    <dl class="stats" aria-label="Ringkasan server">
+      <div><dt>Pemain online</dt><dd id="statOnline">23</dd></div>
+      <div><dt>Pemain terdaftar</dt><dd id="statReg">137</dd></div>
+      <div><dt>Game Version</dt><dd>1.21+</dd></div>
+      <div><dt>Est.</dt><dd>2024</dd></div>
+    </dl>
   </div>
 </section>
 
 <section class="sec" id="jelajahi">
   <div class="wrap">
-    <h2><span class="grad">Jelajahi GammaCube</span></h2>
+    <h2>Explore About GammaCube</h2>
     <p class="sub">Semua halaman server ada di sini.</p>
-    <div class="grid">
-      <a class="card" href="https://www.gammacube.net/wiki" target="_blank" rel="noopener"><div class="ic"><span class="material-icons" aria-hidden="true">menu_book</span></div><h3>Wiki</h3><p>Panduan dan informasi server.</p></a>
-      <a class="card" href="https://www.gammacube.net/toko" target="_blank" rel="noopener"><div class="ic"><span class="material-icons" aria-hidden="true">shopping_cart</span></div><h3>Toko</h3><p>Belanja item dan dukung server.</p></a>
-      <a class="card" href="https://www.gammacube.net/vote" target="_blank" rel="noopener"><div class="ic"><span class="material-icons" aria-hidden="true">thumb_up</span></div><h3>Vote</h3><p>Vote untuk GammaCube dan ambil hadiahnya.</p></a>
-      <a class="card" href="https://www.gammacube.net/leaderboard" target="_blank" rel="noopener"><div class="ic"><span class="material-icons" aria-hidden="true">emoji_events</span></div><h3>Leaderboard</h3><p>Lihat peringkat para pemain.</p></a>
-      <a class="card" href="https://www.gammacube.net/login" target="_blank" rel="noopener"><div class="ic"><span class="material-icons" aria-hidden="true">dashboard</span></div><h3>Dashboard</h3><p>Masuk ke akunmu.</p></a>
-      <a class="card" href="https://discord.gg/gammacube" target="_blank" rel="noopener"><div class="ic"><span class="material-icons" aria-hidden="true">forum</span></div><h3>Discord</h3><p>Ngobrol dan cari teman bermain.</p></a>
+    <div class="links">
+      <a href="https://www.gammacube.net/wiki" target="_blank" rel="noopener"><span class="material-icons ic" aria-hidden="true">menu_book</span><div><h3>Wiki</h3><p>Panduan dan informasi server.</p></div><span class="material-icons go" aria-hidden="true">north_east</span></a>
+      <a href="https://www.gammacube.net/toko" target="_blank" rel="noopener"><span class="material-icons ic" aria-hidden="true">shopping_cart</span><div><h3>Toko</h3><p>Belanja item dan dukung server.</p></div><span class="material-icons go" aria-hidden="true">north_east</span></a>
+      <a href="https://www.gammacube.net/vote" target="_blank" rel="noopener"><span class="material-icons ic" aria-hidden="true">thumb_up</span><div><h3>Vote</h3><p>Vote untuk GammaCube dan ambil hadiahnya.</p></div><span class="material-icons go" aria-hidden="true">north_east</span></a>
+      <a href="https://www.gammacube.net/leaderboard" target="_blank" rel="noopener"><span class="material-icons ic" aria-hidden="true">emoji_events</span><div><h3>Leaderboard</h3><p>Lihat peringkat para pemain.</p></div><span class="material-icons go" aria-hidden="true">north_east</span></a>
+      <a href="https://www.gammacube.net/login" target="_blank" rel="noopener"><span class="material-icons ic" aria-hidden="true">dashboard</span><div><h3>Dashboard</h3><p>Masuk ke akunmu.</p></div><span class="material-icons go" aria-hidden="true">north_east</span></a>
+      <a href="https://discord.gg/gammacube" target="_blank" rel="noopener"><span class="material-icons ic" aria-hidden="true">forum</span><div><h3>Discord</h3><p>Ngobrol dan cari teman bermain.</p></div><span class="material-icons go" aria-hidden="true">north_east</span></a>
     </div>
   </div>
 </section>
 
 <section class="sec" id="join">
-  <div class="wrap">
-    <h2><span class="grad">Cara join</span></h2>
-    <p class="sub">Tiga langkah dan kamu sudah masuk ke server.</p>
+  <div class="wrap split">
+    <div>
+      <h2>Cara join</h2>
+      <p class="sub">Tiga langkah dan kamu sudah masuk ke server.</p>
+    </div>
     <ol class="steps">
       <li><div><b>Buka Minecraft</b><span>Gunakan Minecraft versi 1.21 atau lebih baru.</span></div></li>
-      <li><div><b>Tambah server</b><span>Pilih Multiplayer lalu Add Server, dan isi alamatnya dengan <code>gammacube.net</code>.</span></div></li>
-      <li><div><b>Gabung Discord</b><span>Masuk ke <a href="https://discord.gg/gammacube" target="_blank" rel="noopener">discord.gg/gammacube</a> untuk ngobrol dan cari teman bermain.</span></div></li>
+      <li><div><b>Tambah server</b><span>Pilih Multiplayer lalu Add Server, dan isi ip address nya dengan <code>gammacube.net</code>.</span></div></li>
+      <li><div><b>Gabung Discord</b><span>Masuk ke <a href="https://discord.gg/gammacube" target="_blank" rel="noopener">discord.gg/gammacube</a> untuk cari teman bermain.</span></div></li>
     </ol>
+  </div>
+</section>
+
+<section class="wrap final" aria-label="Ajakan bermain">
+  <div class="finalbox">
+    <div>
+      <h2>Join Discord Gammacube?</h2>
+      <p>IP server <b>gammacube.net</b>, Minecraft 1.21 ke atas.</p>
+    </div>
+    <a class="btn fill" href="https://discord.gg/gammacube" target="_blank" rel="noopener">Join Discord</a>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <div>
-      <span style="display:flex;align-items:center;gap:10px">
-        <svg class="mark" viewBox="0 0 1550 1670" aria-hidden="true"><use href="#gc-mark"/></svg>
-        <span class="grad" style="font-family:var(--display);font-size:15px">GAMMACUBE.NET</span>
-      </span>
-      <small>Bukan produk resmi Minecraft dan tidak berafiliasi dengan Mojang atau Microsoft.</small>
+    <div class="fbrand">
+      <span class="logo">
+       <svg class="mark" viewBox="0 0 1550 1670" aria-hidden="true"><use href="#gc-mark"/></svg><span class="brand">Gamma<span class="cube">Cube</span></span>      </span>
+      <p>Server Minecraft untuk versi 1.21 ke atas.</p>
     </div>
-    <nav aria-label="Tautan footer"><ul>
-      <li><a href="#beranda">Atas</a></li>
-      <li><a href="https://www.gammacube.net/wiki" target="_blank" rel="noopener">Wiki</a></li>
-      <li><a href="https://www.gammacube.net/toko" target="_blank" rel="noopener">Toko</a></li>
-      <li><a href="https://www.gammacube.net/vote" target="_blank" rel="noopener">Vote</a></li>
-      <li><a href="https://discord.gg/gammacube" target="_blank" rel="noopener">Discord</a></li>
-    </ul></nav>
+    <nav aria-label="Tautan footer">
+      <h3>Link</h3>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="https://www.gammacube.net/wiki" target="_blank" rel="noopener">Wiki</a></li>
+        <li><a href="https://www.gammacube.net/toko" target="_blank" rel="noopener">Toko</a></li>
+        <li><a href="https://www.gammacube.net/vote" target="_blank" rel="noopener">Vote</a></li>
+        <li><a href="https://discord.gg/gammacube" target="_blank" rel="noopener">Discord</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap legal">
+    <small> </small>
   </div>
 </footer>
 
